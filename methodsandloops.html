@@ -1,0 +1,26 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Numbers and Date</title>
+</head>
+<body>
+    <h1>Random Numbers and Date</h1>6 
+ <p id="randomNumbers">Random Numbers: </p>
+    <p id="roundedRandom">Rounded Random Number: </p>
+    <p id="currentDate">Current Date: </p>
+    <script>
+        let numbers = "";
+        for (let i = 0; i < 3; i++) {  
+            let num = Math.random() * 100;
+            numbers += num.toFixed(2) + " "; 
+        }
+        document.getElementById("randomNumbers").innerText += numbers;
+        let roundedNum = Math.round(Math.random() * 100);
+        document.getElementById("roundedRandom").innerText += roundedNum;
+        let today = new Date();
+        document.getElementById("currentDate").innerText += today.toLocaleString();
+    </script>
+</body>
+
+</html>
